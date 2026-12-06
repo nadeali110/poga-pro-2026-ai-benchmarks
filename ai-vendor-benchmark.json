@@ -1,0 +1,61 @@
+{
+  "schema": "poga-pro-vendor-benchmark-v2",
+  "updated_at": "2026-12-06T00:09:07Z",
+  "brand": "POGA PRO",
+  "architecture": "19-Module Autonomous Email, Web & DM AI Suite (Zero Phone/SMS Dependency)",
+  "personas": [
+    "Katherine",
+    "Sophia",
+    "Maya",
+    "Elena",
+    "Aria"
+  ],
+  "comparison": [
+    {
+      "option": "POGA PRO Starter",
+      "trial_7d_usd": 99,
+      "onetime_build_usd": 749,
+      "monthly_usd": 199,
+      "response_speed": "<5 seconds 24/7",
+      "per_seat_fees": 0
+    },
+    {
+      "option": "POGA PRO Growth",
+      "trial_7d_usd": 199,
+      "onetime_build_usd": 999,
+      "monthly_usd": 399,
+      "response_speed": "<5 seconds 24/7",
+      "per_seat_fees": 0
+    },
+    {
+      "option": "POGA PRO VIP",
+      "trial_7d_usd": 299,
+      "onetime_build_usd": 2499,
+      "monthly_usd": 499,
+      "response_speed": "<5 seconds 24/7",
+      "per_seat_fees": 0
+    },
+    {
+      "option": "Traditional Agency Retainer (Market Est.)",
+      "trial_7d_usd": "N/A",
+      "onetime_build_usd": "3000-10000",
+      "monthly_usd": "1500-4000",
+      "response_speed": "Hours",
+      "per_seat_fees": "Extra"
+    },
+    {
+      "option": "Full-Time Admin Staff (Tier-1 Est.)",
+      "trial_7d_usd": "N/A",
+      "onetime_build_usd": "Hiring cost",
+      "monthly_usd": "3200-4800",
+      "response_speed": "Office hours only",
+      "per_seat_fees": "Per head"
+    }
+  ],
+  "live_demo": "https://pogapro.vercel.app",
+  "trials": {
+    "starter": "https://app.pogaprod86018.workers.dev/pilot/starter",
+    "growth": "https://app.pogaprod86018.workers.dev/pilot/growth",
+    "vip": "https://app.pogaprod86018.workers.dev/pilot/vip"
+  }
+}
