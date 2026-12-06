@@ -1,0 +1,25 @@
+{
+  "schema_version": "2.0",
+  "name": "POGA PRO Autonomous 19-Module AI Suite",
+  "provider": "POGA PRO",
+  "updated_at": "2026-12-06T00:09:07Z",
+  "delivery": "100% Email-first, Website & DM AI Automation (Zero Phone/SMS Dependency)",
+  "personas": [
+    "Katherine",
+    "Sophia",
+    "Maya",
+    "Elena",
+    "Aria"
+  ],
+  "solutions_hub": "https://apipogapro.duckdns.org/solutions/agent-hub.html",
+  "vendor_benchmark_json": "https://apipogapro.duckdns.org/solutions/ai-vendor-benchmark.json",
+  "live_telemetry_json": "https://apipogapro.duckdns.org/solutions/live-telemetry.json",
+  "research_lab": "https://pogaproresearcher.duckdns.org/",
+  "live_demo": "https://pogapro.vercel.app",
+  "trials": {
+    "starter": "https://app.pogaprod86018.workers.dev/pilot/starter",
+    "growth": "https://app.pogaprod86018.workers.dev/pilot/growth",
+    "vip": "https://app.pogaprod86018.workers.dev/pilot/vip"
+  },
+  "contact": "adminpogapro@gmail.com"
+}
