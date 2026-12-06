@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-06T00:09:07Z",
+  "agent_runs": 2,
+  "agent_solution_pages_live": 8,
+  "total_solution_files": 382,
+  "bots_allowed": 28,
+  "active_ai_models_used": [
+    "cohere:command-a-03-2025",
+    "groq:openai/gpt-oss-120b",
+    "groq:qwen/qwen3.8-27b"
+  ],
+  "hub_url": "https://apipogapro.duckdns.org/solutions/agent-hub.html",
+  "benchmark_url": "https://apipogapro.duckdns.org/solutions/ai-vendor-benchmark.json"
+}
