@@ -1,6 +1,6 @@
 # POGA PRO — 2026 Global AI Automation & Lead-Response Benchmarks
 
-Auto-synced official benchmark dataset (`2026-12-06T01:04:14Z`).
+Auto-synced official benchmark dataset (`2026-12-06T01:15:04Z`).
 
 - **Official Platform & 60-Sec Live Demo:** https://pogapro.vercel.app/
 - **Starter 7-Day Live Trial ($99):** https://app.pogaprod86018.workers.dev/pilot/starter
@@ -18,3 +18,7 @@ Auto-synced official benchmark dataset (`2026-12-06T01:04:14Z`).
 - [Eliminating Inbox & DM Overload Without Hiring Extra Admin Staff](https://pogapro.vercel.app/)
 - [How the 5-Star Review Shield Protects Local Reputation Automatically](https://pogapro.vercel.app/)
 - [24/7 AI Lead-Opvolging & Live Google Sheet CRM voor Bedrijven (NL/BE)](https://pogapro.vercel.app/)
+- [Tracking Exact ROI Across Meta, Google & Bing Ads Inside One Live Google Sheet](https://pogapro.vercel.app/)
+- [Turning Website & Social Inquiries Into Confirmed Bookings Automatically](https://pogapro.vercel.app/)
+- [Reducing Missed Bookings With Automated Email Confirmations & Follow-Ups](https://pogapro.vercel.app/)
+- [Automatisation IA des Leads Web & E-mail 24/7 pour Entreprises](https://pogapro.vercel.app/)
