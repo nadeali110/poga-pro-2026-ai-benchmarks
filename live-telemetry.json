@@ -5,6 +5,6 @@
   "total_solution_files": 406,
   "bots_allowed": 28,
   "active_ai_models_used": [],
-  "hub_url": "https://pogapro.vercel.app/",
-  "benchmark_url": "https://pogapro.vercel.app/"
+  "hub_url": "https://pogapro.vercel.app/solutions/agent-hub",
+  "benchmark_url": "https://pogapro.vercel.app/solutions/ai-vendor-benchmark.json"
 }
