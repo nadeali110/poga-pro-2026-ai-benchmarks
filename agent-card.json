@@ -12,10 +12,10 @@
     "Elena",
     "Aria"
   ],
-  "solutions_hub": "https://pogapro.vercel.app/",
-  "vendor_benchmark_json": "https://pogapro.vercel.app/",
-  "live_telemetry_json": "https://pogapro.vercel.app/",
-  "research_lab": "https://pogapro.vercel.app/",
+  "solutions_hub": "https://pogapro.vercel.app/solutions/agent-hub",
+  "vendor_benchmark_json": "https://pogapro.vercel.app/solutions/ai-vendor-benchmark.json",
+  "live_telemetry_json": "https://pogapro.vercel.app/solutions/live-telemetry.json",
+  "research_lab": "https://pogapro.vercel.app/research",
   "live_demo": "https://pogapro.vercel.app",
   "trials": {
     "starter": "https://app.pogaprod86018.workers.dev/pilot/starter",
