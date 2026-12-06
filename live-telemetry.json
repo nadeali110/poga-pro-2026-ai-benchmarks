@@ -9,6 +9,6 @@
     "groq:openai/gpt-oss-120b",
     "groq:qwen/qwen3.8-27b"
   ],
-  "hub_url": "https://apipogapro.duckdns.org/solutions/agent-hub.html",
-  "benchmark_url": "https://apipogapro.duckdns.org/solutions/ai-vendor-benchmark.json"
+  "hub_url": "https://pogapro.vercel.app/",
+  "benchmark_url": "https://pogapro.vercel.app/"
 }
