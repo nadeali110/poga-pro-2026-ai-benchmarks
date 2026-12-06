@@ -1,12 +1,10 @@
 {
-  "updated_at": "2026-12-06T04:07:20Z",
-  "agent_runs": 6,
+  "updated_at": "2026-12-06T05:07:42Z",
+  "agent_runs": 7,
   "agent_solution_pages_live": 20,
   "total_solution_files": 406,
   "bots_allowed": 28,
-  "active_ai_models_used": [
-    "cohere:command-a-03-2025"
-  ],
+  "active_ai_models_used": [],
   "hub_url": "https://pogapro.vercel.app/",
   "benchmark_url": "https://pogapro.vercel.app/"
 }
