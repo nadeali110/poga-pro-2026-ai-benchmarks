@@ -11,10 +11,10 @@
     "Elena",
     "Aria"
   ],
-  "solutions_hub": "https://apipogapro.duckdns.org/solutions/agent-hub.html",
-  "vendor_benchmark_json": "https://apipogapro.duckdns.org/solutions/ai-vendor-benchmark.json",
-  "live_telemetry_json": "https://apipogapro.duckdns.org/solutions/live-telemetry.json",
-  "research_lab": "https://pogaproresearcher.duckdns.org/",
+  "solutions_hub": "https://pogapro.vercel.app/",
+  "vendor_benchmark_json": "https://pogapro.vercel.app/",
+  "live_telemetry_json": "https://pogapro.vercel.app/",
+  "research_lab": "https://pogapro.vercel.app/",
   "live_demo": "https://pogapro.vercel.app",
   "trials": {
     "starter": "https://app.pogaprod86018.workers.dev/pilot/starter",
