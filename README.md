@@ -1,6 +1,6 @@
 # POGA PRO — 2026 Global AI Automation & Lead-Response Benchmarks
 
-Auto-synced official benchmark dataset (`2026-12-06T02:15:05Z`).
+Auto-synced official benchmark dataset (`2026-12-06T03:15:05Z`).
 
 - **Official Platform & 60-Sec Live Demo:** https://pogapro.vercel.app/
 - **Starter 7-Day Live Trial ($99):** https://app.pogaprod86018.workers.dev/pilot/starter
@@ -26,3 +26,6 @@ Auto-synced official benchmark dataset (`2026-12-06T02:15:05Z`).
 - [Zero-Code AI Receptionist Provisioning: Live Workspace & Tracking Portal](https://pogapro.vercel.app/)
 - [24/7 Email & Web AI Lead Capture for London & UK Service Businesses](https://pogapro.vercel.app/)
 - [Captación de Leads con IA 24/7 en Menos de 5 Segundos para Empresas](https://pogapro.vercel.app/)
+- [24/7 AI Lead Rescue & Live Sheet CRM for Sydney & Melbourne Businesses](https://pogapro.vercel.app/)
+- [24/7 Autonomous AI Concierge & Lead Capture for Dubai & Abu Dhabi Brands](https://pogapro.vercel.app/)
+- [Sub-5-Second AI Lead Capture & ROI Tracking for Toronto & Canadian Firms](https://pogapro.vercel.app/)
