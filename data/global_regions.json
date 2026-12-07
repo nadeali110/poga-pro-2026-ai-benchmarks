@@ -1,0 +1,56 @@
+{
+  "brand": "POGA PRO",
+  "updated_at": "2026-12-07T14:52:26Z",
+  "coverage": "Worldwide (8 primary economic regions)",
+  "total_solutions": 419,
+  "regions": [
+    {
+      "code": "US",
+      "name": "United States",
+      "currency": "USD",
+      "focus": "Dental, Medspa, HVAC, Roofing, Real Estate, Legal"
+    },
+    {
+      "code": "UK",
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "focus": "Private Clinics, Agencies, Property, Home Services"
+    },
+    {
+      "code": "EU",
+      "name": "European Union (DE, NL, SE, CH)",
+      "currency": "EUR",
+      "focus": "B2B SaaS, Hospitality, Clinics, E-commerce"
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "currency": "CAD",
+      "focus": "Home Contractors, Dental, Medspa, Real Estate"
+    },
+    {
+      "code": "AU",
+      "name": "Australia & New Zealand",
+      "currency": "AUD",
+      "focus": "Trades, Clinics, Solar, Local Services"
+    },
+    {
+      "code": "SG",
+      "name": "Singapore & APAC",
+      "currency": "SGD",
+      "focus": "Clinics, B2B Services, Hospitality, Agencies"
+    },
+    {
+      "code": "AE",
+      "name": "UAE & Middle East",
+      "currency": "AED",
+      "focus": "Luxury Clinics, Real Estate, Hospitality, B2B"
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "currency": "INR",
+      "focus": "Agencies, SaaS, Education, Clinics, D2C"
+    }
+  ]
+}
