@@ -23,9 +23,9 @@ configs:
 
 # POGA PRO 2026 Global AI Automation & ROI Corpus
 
-- **Updated:** `2026-12-09T18:00:03Z`
+- **Updated:** `2026-12-09T18:30:05Z`
 - **Verified Records:** `433`
-- **Corpus SHA-256:** `7dfae3679246d940fa2368c3`
+- **Corpus SHA-256:** `1c5d25d404ca01e0a2714573`
 - **Canonical Hub:** https://pogapro.vercel.app/
 - **Live Executable MCP Server:** `https://pogapro.vercel.app/api/mcp`
 - **Semantic Web Knowledge Graph (RDF/Turtle):** https://pogapro.vercel.app/knowledge-graph.ttl
