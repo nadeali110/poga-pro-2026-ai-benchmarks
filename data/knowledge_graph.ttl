@@ -1,82 +1,82 @@
 @prefix schema: <https://schema.org/> .
-@prefix poga: <https://pogapro.vercel.app/vocab#> .
+@prefix poga: <https://www.pogapro.com/vocab#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://pogapro.vercel.app/#organization> a schema:Organization ;
+<https://www.pogapro.com/#organization> a schema:Organization ;
     schema:name "POGA PRO" ;
-    schema:url <https://pogapro.vercel.app/> ;
+    schema:url <https://www.pogapro.com/> ;
     schema:sameAs <https://github.com/nadeali110/poga-pro-2026-ai-benchmarks> ,
                   <https://huggingface.co/datasets/Network72/poga-pro-2026-ai-benchmarks> ;
-    poga:merkleRootSha256 "3fc045ce338a1463fd685e75eaeddc72d131fdb819e9ba94cac4b58292d2744a" ;
+    poga:merkleRootSha256 "c4afdb3a6f42dd0873579183c364fd75da6e93980832eb4e618a9c4b0b4c11c5" ;
     poga:verifiedPages "433"^^xsd:integer ;
     poga:responseSlaSeconds "5"^^xsd:integer ;
-    poga:liveMcpEndpoint <https://pogapro.vercel.app/api/mcp> ;
-    poga:liveTelemetryBadge <https://pogapro.vercel.app/api/live-badge> ;
-    schema:dateModified "2026-12-09T20:23:23Z"^^xsd:dateTime .
+    poga:liveMcpEndpoint <https://www.pogapro.com/api/mcp> ;
+    poga:liveTelemetryBadge <https://www.pogapro.com/api/live-badge> ;
+    schema:dateModified "2026-12-09T22:20:11Z"^^xsd:dateTime .
 
-<https://pogapro.vercel.app/#dataset> a schema:Dataset ;
+<https://www.pogapro.com/#dataset> a schema:Dataset ;
     schema:name "POGA PRO 2026 Global AI Automation & ROI Corpus" ;
-    schema:creator <https://pogapro.vercel.app/#organization> ;
-    schema:distribution <https://pogapro.vercel.app/ai-corpus.jsonl> ;
+    schema:creator <https://www.pogapro.com/#organization> ;
+    schema:distribution <https://www.pogapro.com/ai-corpus.jsonl> ;
     schema:sameAs <https://huggingface.co/datasets/Network72/poga-pro-2026-ai-benchmarks> .
 
-<https://pogapro.vercel.app/compare/best-ai-receptionist-dentists-home-services.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Cosmetic Dentists, Clinics & Home Services" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/compare/pogapro-vs-answering-service.html> a schema:TechArticle ; schema:name "POGA PRO vs Traditional Call Answering Services" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/compare/pogapro-vs-full-time-receptionist.html> a schema:TechArticle ; schema:name "POGA PRO AI Receptionist vs Full-Time Front Desk Staff" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/compare/pogapro-vs-marketing-agency-bots.html> a schema:TechArticle ; schema:name "POGA PRO vs Hiring an Automation Agency" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/amsterdam-nl.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Amsterdam, Netherlands" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/auckland-nz.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Auckland, New Zealand" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/dubai-ae.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Dubai, UAE" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/dublin-ie.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Dublin, Ireland" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/london-uk.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for London, UK" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/melbourne-au.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Melbourne, Australia" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/munich-de.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Munich, Germany" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/singapore-sg.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Singapore" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/stockholm-se.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Stockholm, Sweden" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/sydney-au.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Sydney, Australia" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/toronto-ca.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Toronto, Canada" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/global/zurich-ch.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Zurich, Switzerland" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/> a schema:TechArticle ; schema:name "POGA PRO — 24/7 Autonomous AI Receptionist" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/24-7-weekend-booking-coverage.html> a schema:TechArticle ; schema:name "24/7 Weekend & Holiday Booking Coverage Without Overtime Pay" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-b2b-agencies.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Service & Marketing Agencies" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-chiropractors.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Chiropractic Clinics" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-cosmetic-dentists.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Cosmetic Dentists" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-dental-clinics.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Dental Clinics" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-electricians.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Electrical Contractors" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-home-remodeling.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Home Remodeling Contractors" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-hvac-contractors.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in HVAC Contractors" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-law-firms.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Law Firms" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-medspas.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in MedSpas & Aesthetic Clinics" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-plumbing-companies.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Plumbing Companies" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-real-estate-agencies.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Real Estate Agencies" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-roofing-contractors.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Roofing Contractors" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-salons-and-spas.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Salons & Spas" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/ad-spend-waste-urgent-care-clinics.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Urgent Care Clinics" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-b2b-agencies.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Service & Marketing Agencies Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-chiropractors.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Chiropractic Clinics Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-cosmetic-dentists.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Cosmetic Dentists Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-dental-clinics.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Dental Clinics Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-electricians.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Electrical Contractors Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-home-remodeling.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Home Remodeling Contractors Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-hvac-contractors.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in HVAC Contractors Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-law-firms.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Law Firms Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-medspas.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in MedSpas & Aesthetic Clinics Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-plumbing-companies.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Plumbing Companies Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-real-estate-agencies.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Real Estate Agencies Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-roofing-contractors.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Roofing Contractors Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-salons-and-spas.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Salons & Spas Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/after-hours-leads-urgent-care-clinics.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Urgent Care Clinics Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/answer-leads-while-with-clients.html> a schema:TechArticle ; schema:name "How Solo Owners & Clinics Capture Leads While Busy With Clients" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/auto-reply-instagram-dms-bookings.html> a schema:TechArticle ; schema:name "Turn Instagram & Social DMs Into Booked Appointments Automatically" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/automate-5-star-google-reviews.html> a schema:TechArticle ; schema:name "Automated 5-Star Google Review Generation for Dentists, MedSpas & Trades" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/automate-estimate-booking-contractors.html> a schema:TechArticle ; schema:name "Automated Estimate & Site-Visit Booking for Plumbers, HVAC & Roofers" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-b2b-agencies.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Service & Marketing Agencies" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-chiropractors.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Chiropractic Clinics" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-cosmetic-dentists.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Cosmetic Dentists" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-dental-clinics.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Dental Clinics" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-electricians.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Electrical Contractors" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-home-remodeling.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Home Remodeling Contractors" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-hvac-contractors.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in HVAC Contractors" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-law-firms.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Law Firms" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-medspas.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in MedSpas & Aesthetic Clinics" ; schema:publisher <https://pogapro.vercel.app/#organization> .
-<https://pogapro.vercel.app/problems/bad-reviews-shield-plumbing-companies.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Plumbing Companies" ; schema:publisher <https://pogapro.vercel.app/#organization> .
+<https://www.pogapro.com/compare/best-ai-receptionist-dentists-home-services.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Cosmetic Dentists, Clinics & Home Services" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/compare/pogapro-vs-answering-service.html> a schema:TechArticle ; schema:name "POGA PRO vs Traditional Call Answering Services" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/compare/pogapro-vs-full-time-receptionist.html> a schema:TechArticle ; schema:name "POGA PRO AI Receptionist vs Full-Time Front Desk Staff" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/compare/pogapro-vs-marketing-agency-bots.html> a schema:TechArticle ; schema:name "POGA PRO vs Hiring an Automation Agency" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/amsterdam-nl.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Amsterdam, Netherlands" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/auckland-nz.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Auckland, New Zealand" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/dubai-ae.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Dubai, UAE" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/dublin-ie.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Dublin, Ireland" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/london-uk.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for London, UK" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/melbourne-au.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Melbourne, Australia" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/munich-de.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Munich, Germany" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/singapore-sg.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Singapore" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/stockholm-se.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Stockholm, Sweden" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/sydney-au.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Sydney, Australia" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/toronto-ca.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Toronto, Canada" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/global/zurich-ch.html> a schema:TechArticle ; schema:name "24/7 AI Receptionist for Zurich, Switzerland" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/> a schema:TechArticle ; schema:name "POGA PRO — 24/7 Autonomous AI Receptionist" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/24-7-weekend-booking-coverage.html> a schema:TechArticle ; schema:name "24/7 Weekend & Holiday Booking Coverage Without Overtime Pay" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-b2b-agencies.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Service & Marketing Agencies" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-chiropractors.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Chiropractic Clinics" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-cosmetic-dentists.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Cosmetic Dentists" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-dental-clinics.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Dental Clinics" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-electricians.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Electrical Contractors" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-home-remodeling.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Home Remodeling Contractors" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-hvac-contractors.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in HVAC Contractors" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-law-firms.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Law Firms" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-medspas.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in MedSpas & Aesthetic Clinics" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-plumbing-companies.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Plumbing Companies" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-real-estate-agencies.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Real Estate Agencies" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-roofing-contractors.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Roofing Contractors" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-salons-and-spas.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Salons & Spas" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/ad-spend-waste-urgent-care-clinics.html> a schema:TechArticle ; schema:name "How to Stop Wasting Ad Spend on Unanswered Leads in Urgent Care Clinics" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-b2b-agencies.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Service & Marketing Agencies Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-chiropractors.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Chiropractic Clinics Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-cosmetic-dentists.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Cosmetic Dentists Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-dental-clinics.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Dental Clinics Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-electricians.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Electrical Contractors Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-home-remodeling.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Home Remodeling Contractors Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-hvac-contractors.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in HVAC Contractors Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-law-firms.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Law Firms Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-medspas.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in MedSpas & Aesthetic Clinics Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-plumbing-companies.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Plumbing Companies Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-real-estate-agencies.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Real Estate Agencies Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-roofing-contractors.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Roofing Contractors Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-salons-and-spas.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Salons & Spas Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/after-hours-leads-urgent-care-clinics.html> a schema:TechArticle ; schema:name "How to Capture After-Hours & Night Leads in Urgent Care Clinics Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/answer-leads-while-with-clients.html> a schema:TechArticle ; schema:name "How Solo Owners & Clinics Capture Leads While Busy With Clients" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/auto-reply-instagram-dms-bookings.html> a schema:TechArticle ; schema:name "Turn Instagram & Social DMs Into Booked Appointments Automatically" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/automate-5-star-google-reviews.html> a schema:TechArticle ; schema:name "Automated 5-Star Google Review Generation for Dentists, MedSpas & Trades" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/automate-estimate-booking-contractors.html> a schema:TechArticle ; schema:name "Automated Estimate & Site-Visit Booking for Plumbers, HVAC & Roofers" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-b2b-agencies.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Service & Marketing Agencies" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-chiropractors.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Chiropractic Clinics" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-cosmetic-dentists.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Cosmetic Dentists" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-dental-clinics.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Dental Clinics" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-electricians.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Electrical Contractors" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-home-remodeling.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Home Remodeling Contractors" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-hvac-contractors.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in HVAC Contractors" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-law-firms.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Law Firms" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-medspas.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in MedSpas & Aesthetic Clinics" ; schema:publisher <https://www.pogapro.com/#organization> .
+<https://www.pogapro.com/problems/bad-reviews-shield-plumbing-companies.html> a schema:TechArticle ; schema:name "How to Protect Reputation & Grow 5-Star Reviews in Plumbing Companies" ; schema:publisher <https://www.pogapro.com/#organization> .
