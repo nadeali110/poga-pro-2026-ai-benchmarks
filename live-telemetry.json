@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T00:41:08Z",
-  "agent_runs": 464,
+  "updated_at": "2026-12-10T00:51:19Z",
+  "agent_runs": 465,
   "agent_solution_pages_live": 20,
   "total_solution_files": 488,
   "bots_allowed": 28,
   "active_ai_models_used": [],
-  "hub_url": "https://pogapro.vercel.app/solutions/agent-hub.html",
-  "benchmark_url": "https://pogapro.vercel.app/solutions/ai-vendor-benchmark.json"
+  "hub_url": "https://www.pogapro.com/solutions/agent-hub.html",
+  "benchmark_url": "https://www.pogapro.com/solutions/ai-vendor-benchmark.json"
 }
