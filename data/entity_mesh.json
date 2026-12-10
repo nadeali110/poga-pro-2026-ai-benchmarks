@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T17:11:37Z",
+  "updated_at": "2026-12-10T20:07:29Z",
   "total_pages": 433,
   "svg_pages": 433,
-  "corpus_root_sha256": "3367ac7f61a5dd6cf851044d6f9e1ce4cfdc49a96a14b506064257718a14fbf7",
-  "canonical_base": "https://pogapro.vercel.app",
+  "corpus_root_sha256": "f62a5291a57a2c154bb1c188e62ed086344e55e618ce75f44e5e5937d0ce2c15",
+  "canonical_base": "https://www.pogapro.com",
   "sameAs": [
     "https://github.com/nadeali110/poga-pro-2026-ai-benchmarks",
     "https://huggingface.co/datasets/Network72/poga-pro-2026-ai-benchmarks",
-    "https://pogapro.vercel.app"
+    "https://www.pogapro.com"
   ],
-  "corpus_jsonl_url": "https://pogapro.vercel.app/ai-corpus.jsonl"
+  "corpus_jsonl_url": "https://www.pogapro.com/ai-corpus.jsonl"
 }
