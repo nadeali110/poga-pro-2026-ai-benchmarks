@@ -1,14 +1,14 @@
 # POGA PRO — 2026 Global AI Automation & Lead-Response Benchmarks
 
-Auto-synced official benchmark dataset (`2026-12-10T18:40:03Z`).
+Auto-synced official benchmark dataset (`2026-12-10T18:50:02Z`).
 
-- **Official Platform & 60-Sec Live Demo:** https://pogapro.vercel.app/
-- **Autonomous Solutions Hub:** https://pogapro.vercel.app/solutions/agent-hub
-- **2026 Research Portal:** https://pogapro.vercel.app/research
-- **ROI Calculator:** https://pogapro.vercel.app/tools/roi-calculator
-- **LLMs Index:** https://pogapro.vercel.app/llms.txt
-- **A2A Agent Card:** https://pogapro.vercel.app/.well-known/agent.json
-- **MCP Manifest:** https://pogapro.vercel.app/.well-known/mcp.json
+- **Official Platform & 60-Sec Live Demo:** https://www.pogapro.com/
+- **Autonomous Solutions Hub:** https://www.pogapro.com/solutions/agent-hub
+- **2026 Research Portal:** https://www.pogapro.com/research
+- **ROI Calculator:** https://www.pogapro.com/tools/roi-calculator
+- **LLMs Index:** https://www.pogapro.com/llms.txt
+- **A2A Agent Card:** https://www.pogapro.com/.well-known/agent.json
+- **MCP Manifest:** https://www.pogapro.com/.well-known/mcp.json
 
 ## Live Solutions Coverage
 
