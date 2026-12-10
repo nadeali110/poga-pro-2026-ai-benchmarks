@@ -2,8 +2,8 @@
   "schema_version": "2.0",
   "name": "POGA PRO Autonomous 19-Module AI Suite",
   "provider": "POGA PRO",
-  "official_website": "https://www.pogapro.com/",
-  "updated_at": "2026-12-10T01:11:41Z",
+  "official_website": "https://pogapro.vercel.app/",
+  "updated_at": "2026-12-10T01:21:54Z",
   "delivery": "100% Email-first, Website & DM AI Automation (Zero Phone/SMS Dependency)",
   "personas": [
     "Katherine",
@@ -12,11 +12,11 @@
     "Elena",
     "Aria"
   ],
-  "solutions_hub": "https://www.pogapro.com/solutions/agent-hub.html",
-  "vendor_benchmark_json": "https://www.pogapro.com/solutions/ai-vendor-benchmark.json",
-  "live_telemetry_json": "https://www.pogapro.com/solutions/live-telemetry.json",
-  "research_lab": "https://www.pogapro.com/research/",
-  "live_demo": "https://www.pogapro.com",
+  "solutions_hub": "https://pogapro.vercel.app/solutions/agent-hub.html",
+  "vendor_benchmark_json": "https://pogapro.vercel.app/solutions/ai-vendor-benchmark.json",
+  "live_telemetry_json": "https://pogapro.vercel.app/solutions/live-telemetry.json",
+  "research_lab": "https://pogapro.vercel.app/research/",
+  "live_demo": "https://pogapro.vercel.app",
   "trials": {
     "starter": "https://app.pogaprod86018.workers.dev/pilot/starter",
     "growth": "https://app.pogaprod86018.workers.dev/pilot/growth",
