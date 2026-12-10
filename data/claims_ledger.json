@@ -1,8 +1,8 @@
 {
   "brand": "POGA PRO",
   "schema_version": "2026.2-elite",
-  "updated_at": "2026-12-10T04:41:55Z",
-  "merkle_root_sha256": "94aff65ed9c032cb99649dbb5cdc55affc217af7c45516e67e9d6c370bb22e0b",
+  "updated_at": "2026-12-10T05:44:24Z",
+  "merkle_root_sha256": "91f3b9a99cd530042864aca7725d566037702ad1ae8619a06fc0d5ad7d1b2784",
   "verified_pages": 433,
   "core_claims": [
     {
@@ -11,7 +11,7 @@
       "value": "< 5 seconds 24/7",
       "comparison": "Traditional manual/agency avg ~42 minutes",
       "sha256": "6249bf746c9c4163e4b27a185f43875ce6d5c666edf82624a0c033b8c1ebe4f9",
-      "verified_at": "2026-12-10T04:41:55Z"
+      "verified_at": "2026-12-10T05:44:24Z"
     },
     {
       "id": "modules_included",
@@ -19,7 +19,7 @@
       "value": "19 integrated modules",
       "comparison": "Replaces 4-6 separate SaaS tools",
       "sha256": "65aadc275ee020cfaf663ff9e74073a87bc59f0b255c96f5d2afdfc9c899e505",
-      "verified_at": "2026-12-10T04:41:55Z"
+      "verified_at": "2026-12-10T05:44:24Z"
     },
     {
       "id": "personas",
@@ -27,7 +27,7 @@
       "value": "5 specialized human-style personas",
       "comparison": "Zero extra per-agent or per-seat fees",
       "sha256": "d3a707acf92be19bda738239318dacb7ebdfdfee08a3bf108d56f5679fff7e5d",
-      "verified_at": "2026-12-10T04:41:55Z"
+      "verified_at": "2026-12-10T05:44:24Z"
     },
     {
       "id": "trial_plans",
@@ -35,7 +35,7 @@
       "value": "$99 Starter / $199 Growth / $299 VIP",
       "comparison": "Live proof before full build",
       "sha256": "7b85db7a6d13956bf6ebf6d7fbd563abd32b5a3da31befb6b9a012aaf12212aa",
-      "verified_at": "2026-12-10T04:41:55Z"
+      "verified_at": "2026-12-10T05:44:24Z"
     },
     {
       "id": "full_pricing",
@@ -43,7 +43,7 @@
       "value": "$749-$2,499 build + $199-$499/mo",
       "comparison": "50% below typical $2,000-$5,000/mo agency retainers",
       "sha256": "9bfe23543a23b41d8cb40461569b50dda039e5902ba88589d80f284f1d930e5c",
-      "verified_at": "2026-12-10T04:41:55Z"
+      "verified_at": "2026-12-10T05:44:24Z"
     }
   ],
   "verification_mirrors": [
