@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T06:20:52Z",
+  "updated_at": "2026-12-15T06:42:20Z",
   "total_pages": 433,
   "svg_pages": 433,
-  "corpus_root_sha256": "feacc7962bfb94d14cc76c9470cbdd6a1de2a24121a7d16ff713b0033b70f22d",
+  "corpus_root_sha256": "a49292e24f6c1de8747bf0565902ba94609c2a55187f5ee4274a16378ebecaca",
   "canonical_base": "https://www.pogapro.com",
   "sameAs": [
     "https://github.com/nadeali110/poga-pro-2026-ai-benchmarks",
