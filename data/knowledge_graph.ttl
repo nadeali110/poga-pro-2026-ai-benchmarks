@@ -7,12 +7,12 @@
     schema:url <https://www.pogapro.com/> ;
     schema:sameAs <https://github.com/nadeali110/poga-pro-2026-ai-benchmarks> ,
                   <https://huggingface.co/datasets/Network72/poga-pro-2026-ai-benchmarks> ;
-    poga:merkleRootSha256 "fa754d0a68086ee3f1ce7be1ad2de4a56e1d21f9d85b6738eea7f0fafbf36fd6" ;
+    poga:merkleRootSha256 "17a91cbe9090aa902cfbd233141faaa17bdd448b0e005d53aeec54f51fe340f4" ;
     poga:verifiedPages "439"^^xsd:integer ;
     poga:responseSlaSeconds "5"^^xsd:integer ;
     poga:liveMcpEndpoint <https://www.pogapro.com/api/mcp> ;
     poga:liveTelemetryBadge <https://www.pogapro.com/api/live-badge> ;
-    schema:dateModified "2026-12-26T02:57:16Z"^^xsd:dateTime .
+    schema:dateModified "2026-12-26T03:59:58Z"^^xsd:dateTime .
 
 <https://www.pogapro.com/#dataset> a schema:Dataset ;
     schema:name "POGA PRO 2026 Global AI Automation & ROI Corpus" ;
