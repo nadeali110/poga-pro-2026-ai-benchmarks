@@ -23,7 +23,7 @@ configs:
 
 # POGA PRO 2026 Global AI Automation & ROI Corpus
 
-- **Updated:** `2026-12-27T13:30:06Z`
+- **Updated:** `2026-12-27T14:00:03Z`
 - **Verified Records:** `439`
 - **Corpus SHA-256:** `e0e8a0f6ff3fcc714670ea83`
 - **Canonical Hub:** https://www.pogapro.com/
